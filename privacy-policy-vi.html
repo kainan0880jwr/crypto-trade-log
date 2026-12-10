@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <title>Chính sách quyền riêng tư — Crypto Trade Journal: Nhật ký</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #111; line-height: 1.7; }
+    h1 { font-size: 22px; border-bottom: 1px solid #ddd; padding-bottom: 12px; }
+    h2 { font-size: 17px; margin-top: 28px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+    th, td { border: 1px solid #ddd; padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: #f5f5f5; }
+    tbody th { width: 30%; }
+    code { font-size: 13px; background: #f5f5f5; padding: 0 4px; border-radius: 4px; }
+    footer { margin-top: 40px; font-size: 12px; color: #888; }
+  </style>
+</head>
+<body>
+<h1>Chính sách quyền riêng tư</h1>
+<p>Cập nhật lần cuối: 1 tháng 12, 2026</p>
+<p>Bản dịch này chỉ mang tính tham khảo. Nếu có điểm khác biệt về nội dung, bản tiếng Nhật được ưu tiên áp dụng.</p>
+<p>&quot;暗号資産トレードログ&quot; (sau đây gọi là &quot;Ứng dụng&quot;) là ứng dụng nhật ký dùng để ghi chép và xem lại các giao dịch tiền mã hóa. Chính sách quyền riêng tư này giải thích các loại thông tin mà Ứng dụng xử lý và cách sử dụng thông tin đó.</p>
+<h2>1. Thông tin được xử lý</h2>
+<p>Ứng dụng xử lý các thông tin sau. Ngoại trừ thông tin mua hàng và thanh toán, tất cả đều <strong>chỉ được lưu bên trong thiết bị của bạn</strong> và Nhà điều hành không nhận được.</p>
+<ul><li><strong>Bản ghi lệnh khớp</strong>: sàn giao dịch, mã tài sản, mua/bán, số lượng, giá, phí, ngày giờ khớp lệnh, ID lệnh khớp, ID vị thế, lãi/lỗ đã tất toán, v.v. Đây là dữ liệu được đọc từ tệp lịch sử giao dịch (CSV, ZIP) do người dùng nhập vào, hoặc do người dùng tự nhập tay</li><li><strong>Bản ghi nhập dữ liệu</strong>: tên, khoảng thời gian và số lượng bản ghi của tệp đã nhập (để có thể hủy lần nhập)</li><li><strong>Ghi chú</strong>: lý do giao dịch, nhận xét xem lại, thẻ, cảm xúc lúc đó, việc có tuân thủ quy tắc hay không</li><li><strong>Hình ảnh</strong>: hình ảnh mà người dùng tùy chọn đính kèm vào ghi chú (ví dụ ảnh chụp màn hình biểu đồ)</li><li><strong>Cài đặt</strong>: việc bật/tắt khóa ứng dụng, thời điểm sao lưu gần nhất, v.v.</li><li><strong>Thông tin mua hàng và thanh toán</strong>: trạng thái mua gói đăng ký và gói đã chọn (được xử lý thông qua RevenueCat; xem Mục 3)</li><li><strong>Thông tin liên hệ</strong>: địa chỉ email và nội dung tin nhắn trong yêu cầu liên hệ, cùng phiên bản ứng dụng và hệ điều hành kèm trong yêu cầu (dùng để trả lời và sẽ bị xóa khi không còn cần thiết)</li></ul>
+<h2>2. Thông tin không được xử lý</h2>
+<ul><li>Ứng dụng không yêu cầu nhập ID, mật khẩu hoặc khóa API của sàn giao dịch, và hoàn toàn không giao tiếp với máy chủ của sàn giao dịch</li><li>Ứng dụng không lấy giá thị trường (tỷ giá) của tiền mã hóa</li><li>Ứng dụng không sử dụng thông tin vị trí như GPS, micro, máy ảnh hay danh bạ</li><li>Ứng dụng không sử dụng thông báo</li><li>Ứng dụng không nhúng SDK quảng cáo nhắm mục tiêu theo hành vi</li><li>Ngay cả khi tệp lịch sử giao dịch có ghi họ tên, số tài khoản, v.v., Ứng dụng không đọc và không lưu bất kỳ cột nào ngoài các cột cần thiết cho bản ghi lệnh khớp (Mục 1)</li></ul>
+<h2>3. Gửi dữ liệu đến dịch vụ của bên thứ ba (cung cấp thông tin theo quy định về truyền gửi thông tin ra bên ngoài)</h2>
+<p>Ứng dụng sử dụng các dịch vụ của bên thứ ba sau đây, và một phần dữ liệu được gửi đến máy chủ của từng dịch vụ. <strong>Bản ghi lệnh khớp, ghi chú, hình ảnh, cũng như nội dung và tên của tệp lịch sử giao dịch đều không được gửi đến bất kỳ dịch vụ nào.</strong></p>
+<table><thead><tr><th>Dịch vụ</th><th>Nhà cung cấp</th><th>Thông tin được gửi</th><th>Mục đích sử dụng</th></tr></thead><tbody><tr><td>RevenueCat</td><td>RevenueCat, Inc. (Hoa Kỳ)</td><td>Mã định danh ngẫu nhiên, địa chỉ IP, lịch sử mua hàng, trạng thái gói, mã định danh thiết bị</td><td>Xử lý, quản lý và khôi phục việc mua gói đăng ký</td></tr><tr><td>App Store</td><td>Apple Inc.</td><td>Thông tin giao dịch mua hàng</td><td>Xử lý thanh toán và xác minh giao dịch mua</td></tr><tr><td>Google Play</td><td>Google LLC</td><td>Thông tin giao dịch mua hàng</td><td>Xử lý thanh toán và xác minh giao dịch mua (trong trường hợp cung cấp phiên bản Android)</td></tr><tr><td>Sentry</td><td>Functional Software, Inc. (Hoa Kỳ)</td><td>Thông tin sự cố, loại lỗi và nội dung thông báo lỗi (đã xóa số, vị trí tệp và tên tệp), phân loại nguyên nhân sự cố (ví dụ lý do khóa ứng dụng hoặc việc mua hàng không thành công), nhật ký thao tác trước khi xảy ra lỗi (ví dụ chuyển màn hình; không bao gồm các giá trị đã nhập), thông tin thiết bị và hệ điều hành, phiên bản ứng dụng, mã định danh ngẫu nhiên, địa chỉ IP, quốc gia/khu vực suy ra từ địa chỉ IP</td><td>Phát hiện và khắc phục sự cố</td></tr></tbody></table>
+<p>Vui lòng xem chính sách quyền riêng tư của từng dịch vụ trên trang web của các công ty đó.</p>
+<p><strong>Về việc chuyển dữ liệu ra nước ngoài</strong>: Do việc gửi dữ liệu đến các dịch vụ nêu trên, dữ liệu có thể được xử lý bên ngoài Nhật Bản (Hoa Kỳ, v.v.). Hoa Kỳ không có đạo luật liên bang toàn diện tương đương Luật Bảo vệ thông tin cá nhân của Nhật Bản (có các luật tiểu bang như CCPA), nhưng chúng tôi đã xác nhận rằng các biện pháp bảo vệ tương đương với 8 nguyên tắc của Hướng dẫn về quyền riêng tư của OECD được áp dụng theo điều khoản sử dụng và điều kiện xử lý dữ liệu của từng công ty.</p>
+<h2>4. Truy cập tệp lịch sử giao dịch</h2>
+<p>Để phục vụ chức năng nhập lịch sử giao dịch của sàn, Ứng dụng sử dụng quyền truy cập vào tệp (CSV, ZIP) mà người dùng chọn trong ứng dụng &quot;Tệp&quot; hoặc tương tự.</p>
+<ul><li>Tệp đã chọn được đọc bên trong thiết bị và không được gửi ra bên ngoài</li><li>Bản sao được tạo trong vùng lưu trữ tạm của ứng dụng để phục vụ việc đọc sẽ bị xóa sau khi đọc xong</li><li>Tệp ZIP được giải nén bên trong thiết bị, và các tệp đã giải nén không được lưu lại trên thiết bị</li></ul>
+<h2>5. Truy cập thư viện ảnh</h2>
+<p>Để phục vụ chức năng đính kèm hình ảnh vào ghi chú, Ứng dụng sử dụng màn hình chọn hình ảnh từ thư viện ảnh. Chỉ những hình ảnh đã chọn được sao chép và lưu vào thư mục riêng của ứng dụng; Ứng dụng không đọc toàn bộ thư viện.</p>
+<h2>6. Lưu trữ và quản lý dữ liệu</h2>
+<ul><li>Bản ghi, ghi chú, hình ảnh và cài đặt được lưu bên trong thiết bị. Bản ghi và ghi chú được lưu trong cơ sở dữ liệu được mã hóa bên trong thiết bị (SQLCipher), và khóa của cơ sở dữ liệu này được lưu trong chuỗi khóa (Keychain) của thiết bị (iOS). Hình ảnh được lưu dưới dạng tệp trong thư mục riêng của ứng dụng (tách biệt với cơ sở dữ liệu và thuộc phạm vi bảo vệ dữ liệu của hệ điều hành)</li><li>Khi bạn gỡ cài đặt Ứng dụng, toàn bộ các dữ liệu này trong thiết bị sẽ bị xóa (nếu bạn đã bật sao lưu iCloud trên iOS, dữ liệu vẫn có thể còn trong các bản sao lưu trước đó)</li><li><strong>Sao lưu iCloud</strong>: Nếu bạn bật sao lưu iCloud trên iOS, cơ sở dữ liệu đã mã hóa và khóa dùng để giải mã sẽ nằm trong bản sao lưu iCloud của Apple, và được chuyển sang thiết bị mới khi bạn đổi máy. Việc lưu trữ và mã hóa bản sao lưu do Apple thực hiện, và Nhà điều hành không thể truy cập nội dung đó. Nếu bạn bật &quot;Bảo vệ dữ liệu nâng cao&quot; của iCloud, dữ liệu sẽ được bảo vệ theo cách mà ngay cả Apple cũng không thể giải mã</li><li><strong>Android</strong>: Vì dữ liệu của ứng dụng được loại khỏi phạm vi sao lưu của hệ điều hành, dữ liệu sẽ không được chuyển sang khi đổi máy hoặc cài đặt lại (trong trường hợp cung cấp phiên bản Android)</li><li><strong>Tệp sao lưu</strong>: Bạn có thể tạo tệp sao lưu chứa bản ghi, ghi chú và hình ảnh, được mã hóa bằng mật khẩu do bạn đặt. Nơi lưu do bạn chọn. Mật khẩu không được lưu trên thiết bị hay bởi Nhà điều hành, và nếu quên mật khẩu thì không thể khôi phục. Ứng dụng không tạo tệp sao lưu chưa mã hóa. Cài đặt khóa ứng dụng không được đưa vào bản sao lưu</li><li><strong>Thời gian lưu trữ</strong>: Dữ liệu trong thiết bị được lưu cho đến khi người dùng xóa hoặc gỡ cài đặt Ứng dụng, và không bị tự động xóa khi hết một khoảng thời gian nhất định. Nhà điều hành không nắm giữ các dữ liệu này. Trong số thông tin được gửi đến các dịch vụ ở Mục 3, thông tin sự cố và thông tin lỗi chỉ được lưu trong thời gian cần thiết để xử lý sự cố và sẽ bị xóa sau tối đa 90 ngày. Thông tin liên quan đến mua hàng và thanh toán được lưu theo quy định của từng dịch vụ trong thời gian cần thiết để khôi phục giao dịch mua và lưu giữ chứng từ kế toán</li></ul>
+<h2>7. Quyền của bạn (GDPR/CCPA và các khu vực khác)</h2>
+<p>Tùy theo nơi bạn cư trú, bạn có thể có các quyền đối với dữ liệu cá nhân của mình như truy cập, chỉnh sửa, xóa, hạn chế xử lý, phản đối, và yêu cầu cấp bản sao dữ liệu. Vì hầu như toàn bộ dữ liệu của Ứng dụng chỉ được lưu bên trong thiết bị của bạn, phần lớn các quyền này bạn có thể tự thực hiện thông qua chức năng sao lưu và xóa trong ứng dụng, hoặc bằng cách gỡ cài đặt Ứng dụng. Đối với lượng thông tin rất hạn chế mà Nhà điều hành nắm giữ (địa chỉ email liên hệ, v.v.), vui lòng liên hệ theo địa chỉ ở Mục 12. Về nguyên tắc, chúng tôi sẽ phản hồi trong vòng 2 ngày làm việc. Ứng dụng không được phân phối tại EU/EEA/Vương quốc Anh, nhưng nếu quy định đó được áp dụng với bạn, bạn có quyền khiếu nại với cơ quan giám sát bảo vệ dữ liệu tại nơi bạn ở.</p>
+<p>Dành cho cư dân bang California, Hoa Kỳ: Nhà điều hành không bán hoặc chia sẻ thông tin cá nhân của bạn cho mục đích quảng cáo hành vi xuyên ngữ cảnh.</p>
+<h2>8. Quyền riêng tư của trẻ em</h2>
+<p>Ứng dụng không hướng đến người dưới 18 tuổi (Điều 2 của Điều khoản sử dụng), và chúng tôi không cố ý thu thập thông tin cá nhân từ người dưới 18 tuổi. Nếu bạn cho rằng một người dưới 18 tuổi đã cung cấp thông tin cá nhân, vui lòng liên hệ theo địa chỉ liên hệ. Chúng tôi sẽ xóa ngay.</p>
+<h2>9. Thủ tục yêu cầu công bố, v.v. đối với dữ liệu cá nhân do Nhà điều hành nắm giữ</h2>
+<p>Đối với thông tin cá nhân do Nhà điều hành nắm giữ (địa chỉ email liên hệ, v.v.), các yêu cầu công bố, chỉnh sửa, bổ sung, xóa, ngừng sử dụng, ngừng cung cấp cho bên thứ ba, v.v. theo Luật Bảo vệ thông tin cá nhân của Nhật Bản, vui lòng gửi đến địa chỉ email ở Mục 12. Sau khi xác minh danh tính của bạn, về nguyên tắc chúng tôi sẽ phản hồi trong vòng 2 ngày làm việc. Dữ liệu trong ứng dụng như bản ghi lệnh khớp và ghi chú chỉ được lưu bên trong thiết bị, và Nhà điều hành không thể truy cập.</p>
+<h2>10. Biện pháp quản lý an toàn</h2>
+<p>Để ngăn chặn việc rò rỉ, mất mát hoặc hư hỏng thông tin cá nhân đã thu thập (địa chỉ email liên hệ, v.v.), Nhà điều hành thực hiện các biện pháp quản lý an toàn cần thiết và phù hợp, như ngăn chặn truy cập trái phép và quản lý mật khẩu chặt chẽ.</p>
+<h2>11. Tuyên bố miễn trừ trách nhiệm</h2>
+<p>Ứng dụng không cung cấp tư vấn đầu tư, cũng không mời chào mở tài khoản hay giao dịch tại sàn giao dịch. Giá vốn trung bình, lãi/lỗ, v.v. được hiển thị chỉ là số liệu tham khảo phục vụ việc xem lại, không được bảo đảm về độ chính xác và không thể dùng để tính thuế. Phạm vi trách nhiệm của Nhà điều hành liên quan đến việc sử dụng Ứng dụng được quy định tại Điều 7 của Điều khoản sử dụng.</p>
+<h2>12. Thay đổi Chính sách quyền riêng tư và thông tin liên hệ</h2>
+<p>Chính sách này có thể được cập nhật khi cần thiết. Nếu có thay đổi quan trọng, chúng tôi sẽ thông báo trên trang này hoặc trong ứng dụng. Phiên bản mới nhất luôn được đăng trên trang này.</p>
+<p>Nếu có câu hỏi về quyền riêng tư hoặc yêu cầu công bố, v.v., vui lòng liên hệ theo địa chỉ sau.</p>
+<ul><li>Email: kainan0880jwr@gmail.com</li><li>Nhà điều hành: 池端大輝 (cá nhân kinh doanh)</li><li>Địa chỉ: Sẽ được công bố khi có yêu cầu, về nguyên tắc trong vòng 2 ngày làm việc.</li></ul>
+<footer>© 2026 Daiki Ikebata</footer>
+</body>
+</html>
